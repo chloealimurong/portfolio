@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Chloe Alimurong</title>
+  <meta name="description" content="Projects by Chloe Alimurong: remote sensing, spatial statistics, web tools, story maps and research.">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mandali&family=Raleway+Dots&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+  <canvas id="rain-canvas" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Chloe Alimurong</a>
+    <nav><a href="index.html">Home</a><a href="maps.html">Maps</a><a href="projects.html" class=active>Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  </header>
+  <main class="page-wrap header-card">
+    <h1>Projects</h1>
+    <p class="page-intro">Filter by the kind of work you're looking for.</p>
+    <ul class="chips filter-chips" aria-label="Filter projects by category">
+      <li role="button" tabindex="0" class="filter-chip is-active" data-filter="all" aria-pressed="true">All</li>
+      <li role="button" tabindex="0" class="filter-chip" data-filter="remote-sensing" aria-pressed="false">Remote Sensing &amp; Raster GIS</li>
+      <li role="button" tabindex="0" class="filter-chip" data-filter="modeling" aria-pressed="false">Spatial Statistics &amp; Modeling</li>
+      <li role="button" tabindex="0" class="filter-chip" data-filter="web-tools" aria-pressed="false">Dashboards &amp; Web Tools</li>
+      <li role="button" tabindex="0" class="filter-chip" data-filter="story-maps" aria-pressed="false">Story Maps</li>
+      <li role="button" tabindex="0" class="filter-chip" data-filter="research" aria-pressed="false">Research &amp; Policy</li>
+      <li role="button" tabindex="0" class="filter-chip" data-filter="media" aria-pressed="false">Film &amp; Media</li>
+    </ul>
+
+    <div class="skill-group project-group" data-cat="remote-sensing" id="remote-sensing">
+      <h3>Remote Sensing &amp; Raster GIS</h3>
+      <section class="cards">
+        <a class="card" href="https://arcg.is/f89841" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="assets/projects/helene.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <h3>Hurricane Helene Damage &amp; Grid Exposure</h3>
+          <p>Before-and-after satellite imagery of Florida's Big Bend coast, mapping building damage and the substations, cell towers and fiber in the storm-surge zone.</p>
+          <p class="tags">ArcGIS Pro · Satellite imagery · Change detection · StoryMaps</p>
+        </a>
+        <a class="card" href="https://ntrs.nasa.gov/citations/20250007733" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="assets/projects/nasa-develop.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <h3>New Hampshire Health and Air Quality - NASA DEVELOP</h3>
+          <p>Linking satellite air-quality data to landfills in New Hampshire.</p>
+          <p class="tags">Earth observation · Raster analysis · Public health</p>
+        </a>
+      </section>
+    </div>
+
+    <div class="skill-group project-group" data-cat="modeling" id="modeling">
+      <h3>Spatial Statistics &amp; Predictive Modeling</h3>
+      <section class="cards">
+        <a class="card" href="https://chloealimurong.github.io/hw-3-musa5000/" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="assets/projects/drunk-driving-crashes.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <h3>Predicting Drunk-Driving Crashes in Philadelphia</h3>
+          <p>Logistic regression on 43,364 Philadelphia crashes (2008-2012) to find which crash and neighborhood factors predict a drinking driver. Group project.</p>
+          <p class="tags">R · Logistic regression · ROC / AUC</p>
+        </a>
+        <a class="card" href="https://chloealimurong.github.io/hw-4-musa5000/" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="assets/projects/farmers-markets.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <h3>The Spatial Distribution of Farmers Markets in Philadelphia</h3>
+          <p>Point pattern analysis testing whether 62 farmers markets are clustered, compared against ZIP-code median household income. Group project.</p>
+          <p class="tags">R · Nearest Neighbor Analysis · K-function</p>
+        </a>
+      </section>
+    </div>
+
+    <div class="skill-group project-group" data-cat="web-tools" id="web-tools">
+      <h3>Dashboards &amp; Interactive Web Tools</h3>
+      <section class="cards">
+        <a class="card" href="https://chloealimurong.github.io/engagement-project/common-ground/" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="assets/projects/common-ground.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <h3>Common Ground · Philadelphia</h3>
+          <p>Residents pin lots and say what development they'd welcome; developers and planners find sites that match that demand.</p>
+          <p class="tags">JavaScript · d3.js · Community engagement</p>
+        </a>
+        <a class="card" href="https://chloealimurong.github.io/dashboard-project/adu-query-tool/" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="assets/projects/adu-query-tool.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <h3>Accessory Dwelling Unit Query Tool</h3>
+          <p>Search your address to get a report on whether you can build an accessory dwelling unit under Philadelphia Planning Commission standards, and check your building's zoning overlays.</p>
+          <p class="tags">Mapbox GL JS · JavaScript · Zoning data</p>
+        </a>
+        <a class="card" href="https://www.arcgis.com/apps/dashboards/84a6d1c695964613a63c06e4c6109d02#" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="assets/projects/mapping-black-california.jpg" alt="" loading="lazy"></div>
+          <h3>Stop the Hate Reporting Dashboard - Mapping Black California</h3>
+          <p>An interactive dashboard of hate crime reports across California.</p>
+          <p class="tags">ArcGIS Dashboards · ArcGIS Online</p>
+        </a>
+      </section>
+    </div>
+
+    <div class="skill-group project-group" data-cat="story-maps" id="story-maps">
+      <h3>Story Maps &amp; Spatial Storytelling</h3>
+      <section class="cards">
+        <a class="card" href="https://storymaps.arcgis.com/stories/3fee998485464453878220343151178d" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="assets/projects/geography-of-dc.jpg" alt="" loading="lazy"></div>
+          <h3>Geography of DC</h3>
+          <p>Mapping the spatial patterns of Washington, DC.</p>
+          <p class="tags">ArcGIS StoryMaps</p>
+        </a>
+        <a class="card" href="https://chloealimurong.github.io/story-map-project/cleanupphilly/" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="assets/projects/cleanup-philly.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <h3>Clean Up Your Philadelphia</h3>
+          <p>A story map about excess waste in Philadelphia neighborhoods.</p>
+          <p class="tags">Web mapping · JavaScript</p>
+        </a>
+        <a class="card" href="assets/Shanghai_Virtual_Lilong.pdf" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="assets/projects/shanghai.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          <h3>Shanghai Virtual Lilong</h3>
+          <p>An interactive map exploring the disappearance of Lilong neighborhoods in Shanghai.</p>
+          <p class="tags">Interactive mapping · Urban history</p>
+        </a>
+      </section>
+    </div>
+
+    <div class="skill-group project-group" data-cat="research" id="research">
+      <h3>Research &amp; Policy</h3>
+      <section class="cards">
+        <a class="card" href="assets/2026CTPNReport.pdf" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="assets/projects/ctpn-report.jpg" alt="" loading="lazy"></div>
+          <h3>Protecting Soft Targets in an Age of Complex Threats - CTPN Report 2026</h3>
+          <p>Lead author for the Counter Terrorism Preparedness Network. Wrote the New Orleans, Las Vegas and Southport case studies on the built environment and prevention strategies.</p>
+          <p class="tags">Policy research · Built environment · Emergency management</p>
+        </a>
+        <a class="card" href="project-5.html" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="assets/projects/social-mix.png" alt="" loading="lazy"></div>
+          <h3>Social Mix in East Asia</h3>
+          <p>Co-authored a literature review of social mix policies in East Asia.</p>
+          <p class="tags">Literature review · Housing policy</p>
+        </a>
+      </section>
+    </div>
+
+    <div class="skill-group project-group" data-cat="media" id="media">
+      <h3>Film &amp; Media</h3>
+      <section class="cards">
+        <a class="card" href="https://www.youtube.com/watch?v=nCOA0qPT8gg" target="_blank" rel="noopener noreferrer">
+          <div class="thumb"><img src="https://img.youtube.com/vi/nCOA0qPT8gg/maxresdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/nCOA0qPT8gg/mqdefault.jpg'"></div>
+          <h3>Future City 未来城 in Kunshan, China</h3>
+          <p>A documentary film I made for one of my Media &amp; Arts classes in China.</p>
+          <p class="tags">Documentary · Video editing</p>
+        </a>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">&copy; 2026 Chloe Alimurong. Rain background adapted from <a href="https://openprocessing.org/@u161812/2939960">a sketch by u161812</a>.</footer>
+  <script src="assets/rain.js"></script>
+  <script>
+    // Project filters: "All" shows every category; any other button shows only that one.
+    (function () {
+      var buttons = document.querySelectorAll('.filter-chip');
+      var groups = document.querySelectorAll('.project-group');
+      function show(filter) {
+        buttons.forEach(function (b) {
+          var on = b.dataset.filter === filter;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-pressed', on);
+        });
+        groups.forEach(function (g) {
+          g.hidden = filter !== 'all' && g.dataset.cat !== filter;
+        });
+      }
+      buttons.forEach(function (b) {
+        function pick() {
+          // clicking the active category again goes back to All
+          show(b.classList.contains('is-active') && b.dataset.filter !== 'all' ? 'all' : b.dataset.filter);
+        }
+        b.addEventListener('click', pick);
+        b.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

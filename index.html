@@ -1,114 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script>document.documentElement.classList.add('js');</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chloe Alimurong | Portfolio</title>
-  <meta name="description" content="Portfolio of Chloe Alimurong: maps, research and projects in urban spatial analytics.">
-  <meta property="og:title" content="Chloe Alimurong | Portfolio">
-  <meta property="og:description" content="Maps, research and projects in urban spatial analytics.">
+  <meta name="description" content="Chloe Alimurong, geospatial data scientist: maps, models and tools for infrastructure, resilience and urban systems.">
   <link rel="icon" href="data:,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Mandali&family=Raleway+Dots&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/theme.css">
+  <meta property="og:title" content="Chloe Alimurong | Portfolio">
+  <meta property="og:description" content="Geospatial data scientist: maps, models and tools for infrastructure, resilience and urban systems.">
 </head>
 <body>
   <canvas id="rain-canvas" aria-hidden="true"></canvas>
   <header class="site-header">
-    <nav><a href="index.html" class=active>Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+    <a class="site-title" href="index.html"></a>
+    <nav><a href="index.html" class=active>Home</a><a href="maps.html">Maps</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
   </header>
   <section class="hero">
     <h1>Chloe Alimurong</h1>
-    <p>GIS and data analyst mapping cities and infrastructure.</p>
+    <p>Geospatial data scientist working on infrastructure, resilience and urban systems.</p>
   </section>
-    <h2 class="section-title" id="maps">Maps</h2>
-    <section class="cards maps-grid">
-    <a class="card map-card" href="https://chloealimurong.github.io/30DayMaps-2026/maps/day-9" target="_blank" rel="noopener noreferrer" aria-label="Open Day 9: Urban / Rural">
-      <div class="map-preview">
-        <img src="assets/projects/day-9.png" alt="Day 9: Urban / Rural" loading="lazy">
-      </div>
-      <h3>Urban / Rural</h3>
-      <p>The US drawn from substations linked to cities.</p>
-    </a>
-    <a class="card map-card" href="https://chloealimurong.github.io/30DayMaps-2026/maps/day-12" target="_blank" rel="noopener noreferrer" aria-label="Open Day 12: Power">
-      <div class="map-preview">
-        <img src="assets/projects/day-12.png" alt="Day 12: Power" loading="lazy">
-      </div>
-      <h3>Power</h3>
-      <p>Estimated household electricity bills across Baltimore ZIP codes, year by year.</p>
-    </a>
-    <a class="card map-card" href="https://chloealimurong.github.io/30DayMaps-2026/maps/day-13" target="_blank" rel="noopener noreferrer" aria-label="Open Day 13: Interaction">
-      <div class="map-preview">
-        <img src="assets/projects/day-13.png" alt="Day 13: Interaction" loading="lazy" onerror="this.remove()">
-      </div>
-      <h3>Interaction</h3>
-      <p>Squares fit inside city outlines.</p>
-    </a>
-    <a class="card map-card" href="https://chloealimurong.github.io/collab-map/" target="_blank" rel="noopener noreferrer" aria-label="Open Day 16: Collaborative">
-      <div class="map-preview">
-        <img src="assets/projects/day-16.png" alt="Day 16: Collaborative" loading="lazy" onerror="this.remove()">
-      </div>
-      <h3>Collaborative</h3>
-      <p>Winter storm power outages in Maine, storm by storm, with socially vulnerable towns ringed. Made with Evelyn Zhong.</p>
-    </a>
-    <a class="card map-card" href="https://lnkd.in/p/epxM3isw" target="_blank" rel="noopener noreferrer" aria-label="Open Day 17: Light and Dark">
-      <div class="map-preview">
-        <video src="assets/projects/day-17.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Day 17: Light and Dark, animated map"></video>
-      </div>
-      <h3>Light and Dark</h3>
-      <p>Twilight boundaries and countries in the dark.</p>
-    </a>
-  </section>
-  <h2 class="section-title">Projects</h2>
-  <section class="cards">
-    <a class="card" href="https://www.arcgis.com/apps/dashboards/84a6d1c695964613a63c06e4c6109d02#" target="_blank" rel="noopener noreferrer">
-      <div class="thumb"><img src="assets/projects/mapping-black-california.jpg" alt="" loading="lazy"></div>
-      <h3>Stop the Hate Reporting Dashboard - Mapping Black California</h3>
-      <p>An interactive dashboard of hate crime reports across California.</p>
-    </a>
-    <a class="card" href="https://ntrs.nasa.gov/citations/20250007733" target="_blank" rel="noopener noreferrer">
-      <div class="thumb"><img src="assets/projects/nasa-develop.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
-      <h3>New Hampshire Health and Air Quality - NASA DEVELOP</h3>
-      <p>Linking satellite air-quality data to landfills in New Hampshire.</p>
-    </a>
-    <a class="card" href="assets/Shanghai_Virtual_Lilong.pdf" target="_blank" rel="noopener noreferrer">
-      <div class="thumb"><img src="assets/projects/shanghai.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
-      <h3>Shanghai Virtual Lilong</h3>
-      <p>An interactive map exploring the disappearance of Lilong neighborhoods in Shanghai.</p>
-    </a>
-    <a class="card" href="https://storymaps.arcgis.com/stories/3fee998485464453878220343151178d" target="_blank" rel="noopener noreferrer">
-      <div class="thumb"><img src="assets/projects/geography-of-dc.jpg" alt="" loading="lazy"></div>
-      <h3>Geography of DC</h3>
-      <p>Mapping the spatial patterns of Washington, DC.</p>
-    </a>
-    <a class="card" href="https://chloealimurong.github.io/story-map-project/cleanupphilly/" target="_blank" rel="noopener noreferrer">
-      <div class="thumb"><img src="assets/projects/cleanup-philly.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
-      <h3>Clean Up Your Philadelphia</h3>
-      <p>A story map about excess waste in Philadelphia neighborhoods.</p>
-    </a>
-    <a class="card" href="https://chloealimurong.github.io/dashboard-project/adu-query-tool/" target="_blank" rel="noopener noreferrer">
-      <div class="thumb"><img src="assets/projects/adu-query-tool.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
-      <h3>Accessory Dwelling Unit Query Tool</h3>
-      <p>Search your address to get a report on whether you can build an accessory dwelling unit under Philadelphia Planning Commission standards, and check your building's zoning overlays.</p>
-    </a>
-        <a class="card" href="assets/2026CTPNReport.pdf" target="_blank" rel="noopener noreferrer">
-      <div class="thumb"><img src="assets/projects/ctpn-report.jpg" alt="" loading="lazy"></div>
-      <h3>Protecting Soft Targets in an Age of Complex Threats - CTPN Report 2026</h3>
-      <p>Lead author for the Counter Terrorism Preparedness Network. Wrote the New Orleans, Las Vegas and Southport case studies on the built environment and prevention strategies.</p>
-    </a>
-    <a class="card" href="https://www.youtube.com/watch?v=nCOA0qPT8gg" target="_blank" rel="noopener noreferrer">
-      <div class="thumb"><img src="https://img.youtube.com/vi/nCOA0qPT8gg/maxresdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/nCOA0qPT8gg/mqdefault.jpg'"></div>
-      <h3>Future City 未来城 in Kunshan, China</h3>
-      <p>A documentary film I made for one of my Media &amp; Arts classes in China.</p>
-    </a>
-    <a class="card" href="project-5.html" target="_blank" rel="noopener noreferrer">
-      <div class="thumb"><img src="assets/projects/social-mix.png" alt="" loading="lazy"></div>
-      <h3>Social Mix in East Asia</h3>
-      <p>Co-authored a literature review of social mix policies in East Asia.</p>
-    </a>
-  </section>
-  <footer class="site-footer">&copy; 2026 Chloe Alimurong. Rain background adapted from <a href="https://openprocessing.org/@u161812/2939960">a sketch by u161812</a>.</footer>
+  <footer class="site-footer">&copy; 2026 Chloe Alimurong. Rain background adapted from <a href="https://openprocessing.org/@u161812/2939960">a sketch by u161812</a>. Word animation adapted from <a href="https://openprocessing.org/@u523875/2690534">&ldquo;Parmenides&rdquo; by Richard Whaling</a> (<a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>).</footer>
+  <script src="assets/intro.js"></script>
   <script src="assets/rain.js"></script>
 </body>
 </html>

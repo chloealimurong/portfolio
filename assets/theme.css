@@ -1,0 +1,160 @@
+/* =========================================================
+   theme.css: portfolio overrides, loaded after style.css
+   Fonts, cursor, grey header panels, project filters
+   ========================================================= */
+
+/* ---------- Fonts ---------- */
+
+/* Body text and your name: Mandali */
+body,
+p, li, a, span, button, input, textarea, label,
+.tags, .sub, .site-footer,
+.site-title, .hero h1 {
+  font-family: "Mandali", "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+}
+
+/* All other headings and the nav: Raleway Dots.
+   It's a thin dotted face, so headings are dark navy, a bit larger, and get a
+   hairline stroke that fills in the dots so they read on the light background. */
+h1, h2, h3, h4, h5, h6,
+.section-title, .skills-title, .skill-group h3, .card h3,
+.contact-hero h1, .contact-link .label,
+.site-header nav a {
+  font-family: "Raleway Dots", "Mandali", sans-serif !important;
+  font-weight: 400 !important;
+  color: #12285c;
+  -webkit-text-stroke: 0.6px currentColor;
+}
+.site-header nav a { font-size: 1.4rem; letter-spacing: 0.04em; }
+.page-wrap h1, .contact-hero h1 { font-size: clamp(2.8rem, 6vw, 4.5rem); -webkit-text-stroke: 1.2px currentColor; }
+.skills-title, .page-wrap h2 { font-size: 2.2rem; -webkit-text-stroke: 0.9px currentColor; }
+.skill-group h3 {
+  font-size: 1.35rem;
+  letter-spacing: 0.08em;
+  color: #1b6fb8;
+  -webkit-text-stroke: 0.8px currentColor;
+}
+.card h3 { font-size: 1.45rem; -webkit-text-stroke: 0.7px currentColor; }
+
+/* Your name keeps its own look (no dots, no stroke) */
+.site-title, .hero h1 { -webkit-text-stroke: 0 !important; }
+
+/* ---------- Cursor (save cursor.png in assets/) ---------- */
+html, body { cursor: url('cursor.png') 0 0, auto; }
+a, button, .card { cursor: url('cursor.png') 0 0, pointer; }
+
+/* ---------- Grey header panel (Maps and Projects) ---------- */
+.page-wrap.header-card {
+  max-width: 76rem;            /* wider than About's 46rem so the cards have room */
+  margin: 0.5rem auto 4rem;
+  padding: 2.4rem 2.8rem 2.8rem;
+  background: linear-gradient(180deg, #ffffff 0%, #f4f5f6 40%, #e7e9eb 100%);
+  border: 1px solid #d9dde1;
+  border-radius: 18px;
+  box-shadow: 0 1px 0 #fff inset, 0 8px 24px rgba(20, 60, 110, 0.12);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.page-wrap.header-card h1 { color: #1b8fd2; margin-bottom: 0.25rem; }
+.page-intro { margin: 0 0 1.75rem; opacity: 0.75; font-size: 1.05rem; }
+
+/* Cards sitting inside the grey panel: lose the extra outer padding so they
+   line up with the title, and get a soft white tile look */
+.header-card .cards {
+  padding: 0;
+  margin: 0;
+  max-width: none;
+  gap: 1.5rem;
+}
+.header-card .card {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid #dde3e8;
+  box-shadow: 0 2px 8px rgba(20, 60, 110, 0.06);
+}
+.header-card .card:hover { background: #fff; box-shadow: 0 6px 18px rgba(20, 60, 110, 0.12); }
+
+@media (max-width: 700px) {
+  .page-wrap.header-card { margin: 0.5rem 4vw 3rem; padding: 1.6rem 1.3rem 2rem; }
+}
+
+/* Maps: three across on wide screens, fewer on smaller ones */
+.header-card .maps-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1000px) { .header-card .maps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px)  { .header-card .maps-grid { grid-template-columns: 1fr; } }
+
+/* ---------- Project filters ----------
+   They use the same .chips pills as the skills on the About page;
+   the selected one stays filled in blue, like a skill chip on hover. */
+.filter-chips { margin: 0.5rem 0 1rem; }
+.filter-chips li { cursor: url('cursor.png') 0 0, pointer; user-select: none; }
+.header-card .chips li {
+  background: rgba(168, 212, 246, 0.35);
+  border: 1px solid rgba(11, 79, 214, 0.18);
+  font-size: 0.9rem;
+  padding: 0.4rem 1rem;
+}
+.header-card .chips li:hover { background: var(--blue); color: var(--white); }
+.filter-chips li.is-active { background: var(--blue); color: var(--white); border-color: var(--blue); }
+.filter-chips li:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+
+/* ---------- Project groups ---------- */
+.project-group { margin-top: 2.25rem; padding-top: 1.5rem; border-top: 1px solid #dde2e6; }
+.project-group h3 { margin: 0 0 1rem; }
+.project-group[hidden] { display: none; }
+.tags { font-size: 0.8rem; letter-spacing: 0.03em; opacity: 0.65; margin-top: 0.4rem; }
+
+/* Project card titles sit inside .skill-group, so undo the small-caps
+   category label style for them */
+.project-group .card h3 {
+  text-transform: none;
+  letter-spacing: 0.01em;
+  font-size: 1.45rem;
+  color: var(--ink);
+  -webkit-text-stroke: 0.7px currentColor;
+}
+
+/* ---------- Home intro: words glow in one at a time (assets/intro.js) ----------
+   Adapted from "Parmenides" by Richard Whaling, CC BY-NC-SA 3.0 */
+.js:not(.intro-ready):not(.intro-still) .hero h1,
+.js:not(.intro-ready):not(.intro-still) .hero p { opacity: 0; }   /* no flash before the words split */
+
+.intro-word {
+  display: inline-block;
+  opacity: 0;
+  color: var(--word-color);
+  animation: intro-glow 2.8s cubic-bezier(.25, .6, .3, 1) forwards;
+}
+@keyframes intro-glow {
+  0%   { opacity: 0; color: #fff; filter: blur(10px);
+         text-shadow: 0 0 28px var(--glow-color), 0 0 10px var(--glow-color); }
+  18%  { opacity: 1; color: #fff; filter: blur(2.5px);
+         text-shadow: 0 0 24px var(--glow-color), 0 0 8px var(--glow-color); }
+  60%  { opacity: 1; color: var(--word-color); filter: blur(0);
+         text-shadow: 0 0 16px var(--glow-color); }
+  100% { opacity: 1; color: var(--word-color); filter: blur(0);
+         text-shadow: 0 0 10px color-mix(in srgb, var(--glow-color) 35%, transparent); }
+}
+.intro-still .intro-word {
+  animation: none; opacity: 1;
+  text-shadow: 0 0 10px color-mix(in srgb, var(--glow-color) 35%, transparent);
+}
+.hero p { font-size: 1.25rem; max-width: 40rem; }
+
+/* ---------- Footer pinned to the bottom of the page ----------
+   The page is a column at least as tall as the window; the footer
+   is pushed down to fill any leftover space on short pages. */
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+.site-footer { margin-top: auto; }
+/* centered panels need an explicit width inside the column layout */
+.page-wrap { width: calc(100% - 8vw); }
+
+/* Nav on phones: smaller links that wrap instead of running off the screen */
+@media (max-width: 600px) {
+  .site-header nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem 1rem; }
+  .site-header nav a { margin-left: 0; font-size: 1.15rem; }
+}
