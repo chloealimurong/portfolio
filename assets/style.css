@@ -51,6 +51,7 @@ a:hover { color: var(--blue-deep); }
   .site-header nav { margin-left: 0; }
 }
 
+
 /* Maps */
 .maps-grid { grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr)); padding-bottom: 2rem; }
 .map-preview { display: block; position: relative; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 8px; margin-bottom: .8rem; background: rgba(255,255,255,.3); }
